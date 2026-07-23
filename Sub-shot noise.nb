@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   1082306,      23101]
-NotebookOptionsPosition[   1061360,      22759]
-NotebookOutlinePosition[   1061870,      22777]
-CellTagsIndexPosition[   1061827,      22774]
+NotebookDataLength[   1183905,      25524]
+NotebookOptionsPosition[   1162907,      25182]
+NotebookOutlinePosition[   1163439,      25200]
+CellTagsIndexPosition[   1163396,      25197]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -59,12 +59,12 @@ Cell["Atomic & Laser Physics, University of Oxford", "Department",
 5cbd5acbe84d"],
 
 Cell["\<\
-Apr 2026
+July 2026
 melanie.bautistacruz@keble.ox.ac.uk\
 \>", "Date",
  CellChangeTimes->{{3.9797931950508137`*^9, 3.979793209776596*^9}, {
-  3.9862744660459614`*^9, 
-  3.986274467973255*^9}},ExpressionUUID->"6a119c69-51fc-474c-8cdf-\
+  3.9862744660459614`*^9, 3.986274467973255*^9}, {3.993825033965105*^9, 
+  3.993825036726488*^9}},ExpressionUUID->"6a119c69-51fc-474c-8cdf-\
 d56cde39386d"],
 
 Cell[CellGroupData[{
@@ -336,11 +336,12 @@ Cell[BoxData[
 
 Cell["\<\
 Note that the fact that channels 3 and 4 are the identity matrix means that \
-they are in the vaccum state. Which is a sensible assumption because they are \
+they are in the vaccum state. This is a sensible assumption because they are \
 the loss channels.\
 \>", "Text",
- CellChangeTimes->{{3.9862733548925037`*^9, 
-  3.9862734035241776`*^9}},ExpressionUUID->"1c1c9c16-9ff7-c143-8f7d-\
+ CellChangeTimes->{{3.986273354892504*^9, 3.986273403524177*^9}, {
+  3.9938250666447144`*^9, 
+  3.9938250673443546`*^9}},ExpressionUUID->"1c1c9c16-9ff7-c143-8f7d-\
 8905032996de"]
 }, Open  ]],
 
@@ -1558,44 +1559,7 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
     3.97965876378334*^9, 3.979658769322489*^9}, 3.979659116729824*^9},
   ExpressionUUID->"ada1d607-83ea-c840-b65c-fa50ec837b8b"],
  "\n\nThe descomposition of each of the 5 fourth-moments is the following:\n\n\
-1st term\n",
- Cell[BoxData[
-  RowBox[{
-   TemplateBox[<|"boxes" -> FormBox[
-       RowBox[{"\[LeftAngleBracket]", 
-         SuperscriptBox[
-          RowBox[{"(", 
-            RowBox[{
-              SubsuperscriptBox[
-               StyleBox["a", "TI"], "1", "\[Dagger]"], 
-              SubscriptBox[
-               StyleBox["a", "TI"], "1"]}], ")"}], "4"], 
-         "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle( a_1^\\dagger a_1 )^4\\rangle", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], "=", 
-   RowBox[{
-    TemplateBox[<|"boxes" -> FormBox[
-        RowBox[{"\[LeftAngleBracket]", 
-          RowBox[{
-            SubscriptBox[
-             StyleBox["a", "TI"], "1"], 
-            SubsuperscriptBox[
-             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
-          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"], " ", 
-    TemplateBox[<|"boxes" -> FormBox[
-        RowBox[{"\[LeftAngleBracket]", 
-          RowBox[{
-            SubsuperscriptBox[
-             StyleBox["a", "TI"], "1", "\[Dagger]"], 
-            SubscriptBox[
-             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
-        TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"]}]}]],ExpressionUUID->
-  "f0b623f2-6b4f-1343-be4d-16d69c705207"],
- "\n\n",
+1st term\n\n",
  Cell[BoxData[{
   RowBox[{
    TemplateBox[<|"boxes" -> FormBox[
@@ -1611,17 +1575,40 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
      "\\langle( a_1^\\dagger a_1 )^4\\rangle", "state" -> "Boxes"|>,
     "TeXAssistantTemplate"], "=", 
    RowBox[{
-    TemplateBox[<|"boxes" -> FormBox[
-        RowBox[{"\[LeftAngleBracket]", 
-          RowBox[{
-            SubsuperscriptBox[
-             StyleBox["a", "TI"], "1", "\[Dagger]"], 
-            SubscriptBox[
-             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
-        TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"], "+", 
-    RowBox[{"14", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "3"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle^3", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"11", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
          SuperscriptBox[
           RowBox[{"\[LeftAngleBracket]", 
@@ -1632,52 +1619,177 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
                StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
          TraditionalForm], "errors" -> {}, "input" -> 
        "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"36", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SuperscriptBox[
-          RowBox[{"\[LeftAngleBracket]", 
-            RowBox[{
-              SubsuperscriptBox[
-               StyleBox["a", "TI"], "1", "\[Dagger]"], 
-              SubscriptBox[
-               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "3"], 
-         TraditionalForm], "errors" -> {}, "input" -> 
-       "\\langle a_1^\\dagger a_1 \\rangle^3", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"24", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SuperscriptBox[
-          RowBox[{"\[LeftAngleBracket]", 
-            RowBox[{
-              SubsuperscriptBox[
-               StyleBox["a", "TI"], "1", "\[Dagger]"], 
-              SubscriptBox[
-               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "4"], 
-         TraditionalForm], "errors" -> {}, "input" -> 
-       "\\langle a_1^\\dagger a_1 \\rangle^4", "state" -> "Boxes"|>,
       "TeXAssistantTemplate"]}]}]}], "\[IndentingNewLine]", 
-  RowBox[{"=", 
+  RowBox[{
    RowBox[{
+    RowBox[{"+", "7"}], 
     TemplateBox[<|"boxes" -> FormBox[
-        SubscriptBox["\[Gamma]", "11"], TraditionalForm], "errors" -> {}, 
-      "input" -> "\\gamma_{11}", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"], "+", 
-    RowBox[{"14", 
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_1 a_1^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", 
+   RowBox[{"11", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "3"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle^3", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "40"}], " ", 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "11", "2"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{11}^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"36", 
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "11", "3"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{11}^3", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"24", 
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "11", "4"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{11}^4", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}]}]}]}],ExpressionUUID->
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], "  ", "+", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "4"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle^4", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "25"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"9", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle^2", "state" -> 
+      "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]"}],ExpressionUUID->
   "38b8802c-ba31-fb43-981a-ba06a557f7cd"],
  "\n\n2nd term\n\n",
  Cell[BoxData[{
@@ -1695,17 +1807,40 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
      "\\langle( a_2^\\dagger a_2 )^4\\rangle", "state" -> "Boxes"|>,
     "TeXAssistantTemplate"], "=", 
    RowBox[{
-    TemplateBox[<|"boxes" -> FormBox[
-        RowBox[{"\[LeftAngleBracket]", 
-          RowBox[{
-            SubsuperscriptBox[
-             StyleBox["a", "TI"], "2", "\[Dagger]"], 
-            SubscriptBox[
-             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
-        TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"], "+", 
-    RowBox[{"14", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "3"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle^3", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"11", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
          SuperscriptBox[
           RowBox[{"\[LeftAngleBracket]", 
@@ -1716,52 +1851,177 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
                StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
          TraditionalForm], "errors" -> {}, "input" -> 
        "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"36", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SuperscriptBox[
-          RowBox[{"\[LeftAngleBracket]", 
-            RowBox[{
-              SubsuperscriptBox[
-               StyleBox["a", "TI"], "2", "\[Dagger]"], 
-              SubscriptBox[
-               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "3"], 
-         TraditionalForm], "errors" -> {}, "input" -> 
-       "\\langle a_2^\\dagger a_2 \\rangle^3", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"24", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SuperscriptBox[
-          RowBox[{"\[LeftAngleBracket]", 
-            RowBox[{
-              SubsuperscriptBox[
-               StyleBox["a", "TI"], "2", "\[Dagger]"], 
-              SubscriptBox[
-               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "4"], 
-         TraditionalForm], "errors" -> {}, "input" -> 
-       "\\langle a_2^\\dagger a_2 \\rangle^4", "state" -> "Boxes"|>,
       "TeXAssistantTemplate"]}]}]}], "\[IndentingNewLine]", 
-  RowBox[{"=", 
+  RowBox[{
    RowBox[{
+    RowBox[{"+", "7"}], 
     TemplateBox[<|"boxes" -> FormBox[
-        SubscriptBox["\[Gamma]", "22"], TraditionalForm], "errors" -> {}, 
-      "input" -> "\\gamma_{22}", "state" -> "Boxes"|>,
-     "TeXAssistantTemplate"], "+", 
-    RowBox[{"14", 
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_2 a_2^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", 
+   RowBox[{"11", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "3"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle^3", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "40"}], " ", 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "22", "2"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{22}^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"36", 
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "22", "3"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{22}^3", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"24", 
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
      TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "22", "4"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{22}^4", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}]}]}]}], "Text",
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], "  ", "+", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "4"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle^4", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "25"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"9", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_2^\\dagger a_2^\\dagger \\rangle^2", "state" -> 
+      "Boxes"|>,
+     "TeXAssistantTemplate"]}]}]}], "Text",
   CellChangeTimes->{{3.9796587830129223`*^9, 3.979658787789244*^9}},
   ExpressionUUID->"06d0a2c1-dead-7b4e-8a82-7ec9b74186a3"],
  "\n\n3rd term\n\n",
@@ -1785,10 +2045,32 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
     "\\langle( a_1^\\dagger a_1 )^3 ( a_2^\\dagger a_2 )\\rangle", "state" -> 
     "Boxes"|>,
    "TeXAssistantTemplate"], "\[IndentingNewLine]", 
-  RowBox[{"=", 
-   RowBox[{
-    RowBox[{"(", 
+  RowBox[{
+   RowBox[{"=", 
+    RowBox[{
      RowBox[{
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          SuperscriptBox[
+           RowBox[{"\[LeftAngleBracket]", 
+             RowBox[{
+               SubscriptBox[
+                StyleBox["a", "TI"], "1"], 
+               SubsuperscriptBox[
+                StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+             "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {},
+         "input" -> "\\langle a_1 a_1^\\dagger \\rangle^2", "state" -> 
+        "Boxes"|>,
+       "TeXAssistantTemplate"], 
       TemplateBox[<|"boxes" -> FormBox[
           RowBox[{"\[LeftAngleBracket]", 
             RowBox[{
@@ -1798,110 +2080,579 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
                StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
           TraditionalForm], "errors" -> {}, "input" -> 
         "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"], "+", 
-      RowBox[{"6", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SuperscriptBox[
-            RowBox[{"\[LeftAngleBracket]", 
-              RowBox[{
-                SubsuperscriptBox[
-                 StyleBox["a", "TI"], "1", "\[Dagger]"], 
-                SubscriptBox[
-                 StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
-           TraditionalForm], "errors" -> {}, "input" -> 
-         "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}], "+", 
-      RowBox[{"6", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SuperscriptBox[
-            RowBox[{"\[LeftAngleBracket]", 
-              RowBox[{
-                SubsuperscriptBox[
-                 StyleBox["a", "TI"], "1", "\[Dagger]"], 
-                SubscriptBox[
-                 StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "3"], 
-           TraditionalForm], "errors" -> {}, "input" -> 
-         "\\langle a_1^\\dagger a_1 \\rangle^3", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}]}], ")"}], 
+       "TeXAssistantTemplate"]}], "  ", "+", " ", 
+     RowBox[{"4", 
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+        "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          SuperscriptBox[
+           RowBox[{"\[LeftAngleBracket]", 
+             RowBox[{
+               SubsuperscriptBox[
+                StyleBox["a", "TI"], "1", "\[Dagger]"], 
+               SubscriptBox[
+                StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"]}]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "3"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "3"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle^3", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], "  "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "6"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "10"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"6", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
     TemplateBox[<|"boxes" -> FormBox[
         RowBox[{"\[LeftAngleBracket]", 
           RowBox[{
             SubsuperscriptBox[
              StyleBox["a", "TI"], "2", "\[Dagger]"], 
             SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
         TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
      "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
   RowBox[{
-   RowBox[{"+", "18"}], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SuperscriptBox[
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "6"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"7", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "7"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"12", 
+    TemplateBox[<|"boxes" -> FormBox[
         RowBox[{"\[LeftAngleBracket]", 
           RowBox[{
             SubsuperscriptBox[
              StyleBox["a", "TI"], "1", "\[Dagger]"], 
             SubscriptBox[
-             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
-       TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       RowBox[{"\[LeftAngleBracket]", 
-         RowBox[{
-           SubsuperscriptBox[
-            StyleBox["a", "TI"], "1", "\[Dagger]"], 
-           SubscriptBox[
-            StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
-       TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       RowBox[{"\[LeftAngleBracket]", 
-         RowBox[{
-           SubsuperscriptBox[
-            StyleBox["a", "TI"], "2", "\[Dagger]"], 
-           SubscriptBox[
-            StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
-       TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"]}], "\[IndentingNewLine]", 
-  RowBox[{"=", 
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
    RowBox[{
-    RowBox[{
-     RowBox[{"(", 
-      RowBox[{
-       TemplateBox[<|"boxes" -> FormBox[
-           SubscriptBox["\[Gamma]", "11"], TraditionalForm], "errors" -> {}, 
-         "input" -> "\\gamma_{11}", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"], "+", 
-       RowBox[{"6", 
-        TemplateBox[<|"boxes" -> FormBox[
-            SubsuperscriptBox["\[Gamma]", "11", "2"], TraditionalForm], 
-          "errors" -> {}, "input" -> "\\gamma_{11}^2", "state" -> "Boxes"|>,
-         "TeXAssistantTemplate"]}], "+", 
-       RowBox[{"6", 
-        TemplateBox[<|"boxes" -> FormBox[
-            SubsuperscriptBox["\[Gamma]", "11", "3"], TraditionalForm], 
-          "errors" -> {}, "input" -> "\\gamma_{11}^3", "state" -> "Boxes"|>,
-         "TeXAssistantTemplate"]}]}], ")"}], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "22"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{22}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"18", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "11", "2"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{11}^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "21"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{21}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "65"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{65}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}]}]}]}],ExpressionUUID->
+    RowBox[{"+", " ", "12"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"9", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{"+", " ", 
+   RowBox[{"9", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], " "}]}]}],ExpressionUUID->
   "4c579c09-79f3-8d4f-abc0-307b942b389d"],
  "\n\n4th term\n\n",
  Cell[BoxData[{
@@ -1924,10 +2675,32 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
     "\\langle( a_2^\\dagger a_2 )^3 ( a_1^\\dagger a_1 )\\rangle", "state" -> 
     "Boxes"|>,
    "TeXAssistantTemplate"], "\[IndentingNewLine]", 
-  RowBox[{"=", 
-   RowBox[{
-    RowBox[{"(", 
+  RowBox[{
+   RowBox[{"=", 
+    RowBox[{
      RowBox[{
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          SuperscriptBox[
+           RowBox[{"\[LeftAngleBracket]", 
+             RowBox[{
+               SubscriptBox[
+                StyleBox["a", "TI"], "2"], 
+               SubsuperscriptBox[
+                StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+             "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {},
+         "input" -> "\\langle a_2 a_2^\\dagger \\rangle^2", "state" -> 
+        "Boxes"|>,
+       "TeXAssistantTemplate"], 
       TemplateBox[<|"boxes" -> FormBox[
           RowBox[{"\[LeftAngleBracket]", 
             RowBox[{
@@ -1937,110 +2710,579 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
                StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
           TraditionalForm], "errors" -> {}, "input" -> 
         "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"], "+", 
-      RowBox[{"6", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SuperscriptBox[
-            RowBox[{"\[LeftAngleBracket]", 
-              RowBox[{
-                SubsuperscriptBox[
-                 StyleBox["a", "TI"], "2", "\[Dagger]"], 
-                SubscriptBox[
-                 StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
-           TraditionalForm], "errors" -> {}, "input" -> 
-         "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}], "+", 
-      RowBox[{"6", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SuperscriptBox[
-            RowBox[{"\[LeftAngleBracket]", 
-              RowBox[{
-                SubsuperscriptBox[
-                 StyleBox["a", "TI"], "2", "\[Dagger]"], 
-                SubscriptBox[
-                 StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "3"], 
-           TraditionalForm], "errors" -> {}, "input" -> 
-         "\\langle a_2^\\dagger a_2 \\rangle^3", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}]}], ")"}], 
+       "TeXAssistantTemplate"]}], "  ", "+", " ", 
+     RowBox[{"4", 
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+        "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"], 
+      TemplateBox[<|"boxes" -> FormBox[
+          SuperscriptBox[
+           RowBox[{"\[LeftAngleBracket]", 
+             RowBox[{
+               SubsuperscriptBox[
+                StyleBox["a", "TI"], "2", "\[Dagger]"], 
+               SubscriptBox[
+                StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+          TraditionalForm], "errors" -> {}, "input" -> 
+        "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"]}]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "3"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "3"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^3", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], "  "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "6"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"], 
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+            "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "10"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"6", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
     TemplateBox[<|"boxes" -> FormBox[
         RowBox[{"\[LeftAngleBracket]", 
           RowBox[{
             SubsuperscriptBox[
              StyleBox["a", "TI"], "1", "\[Dagger]"], 
             SubscriptBox[
-             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
         TraditionalForm], "errors" -> {}, "input" -> 
-      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
      "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
   RowBox[{
-   RowBox[{"+", "18"}], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SuperscriptBox[
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "6"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"7", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "7"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"12", 
+    TemplateBox[<|"boxes" -> FormBox[
         RowBox[{"\[LeftAngleBracket]", 
           RowBox[{
             SubsuperscriptBox[
              StyleBox["a", "TI"], "2", "\[Dagger]"], 
             SubscriptBox[
-             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "12"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"9", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"+", " ", "9"}], 
+   TemplateBox[<|"boxes" -> FormBox[
+       RowBox[{"\[LeftAngleBracket]", 
+         RowBox[{
+           SubscriptBox[
+            StyleBox["a", "TI"], "2"], 
+           SubscriptBox[
+            StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
        TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
     "TeXAssistantTemplate"], 
    TemplateBox[<|"boxes" -> FormBox[
        RowBox[{"\[LeftAngleBracket]", 
          RowBox[{
            SubsuperscriptBox[
             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+           SubsuperscriptBox[
+            StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+         "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+     "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+    "TeXAssistantTemplate"], 
+   TemplateBox[<|"boxes" -> FormBox[
+       RowBox[{"\[LeftAngleBracket]", 
+         RowBox[{
+           SubscriptBox[
+            StyleBox["a", "TI"], "1"], 
            SubscriptBox[
             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
        TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
     "TeXAssistantTemplate"], 
    TemplateBox[<|"boxes" -> FormBox[
        RowBox[{"\[LeftAngleBracket]", 
          RowBox[{
            SubsuperscriptBox[
             StyleBox["a", "TI"], "2", "\[Dagger]"], 
-           SubscriptBox[
-            StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
-       TraditionalForm], "errors" -> {}, "input" -> 
-     "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"]}], "\[IndentingNewLine]", 
-  RowBox[{"=", 
-   RowBox[{
-    RowBox[{
-     RowBox[{"(", 
-      RowBox[{
-       TemplateBox[<|"boxes" -> FormBox[
-           SubscriptBox["\[Gamma]", "22"], TraditionalForm], "errors" -> {}, 
-         "input" -> "\\gamma_{22}", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"], "+", 
-       RowBox[{"6", 
-        TemplateBox[<|"boxes" -> FormBox[
-            SubsuperscriptBox["\[Gamma]", "22", "2"], TraditionalForm], 
-          "errors" -> {}, "input" -> "\\gamma_{22}^2", "state" -> "Boxes"|>,
-         "TeXAssistantTemplate"]}], "+", 
-       RowBox[{"6", 
-        TemplateBox[<|"boxes" -> FormBox[
-            SubsuperscriptBox["\[Gamma]", "22", "3"], TraditionalForm], 
-          "errors" -> {}, "input" -> "\\gamma_{22}^3", "state" -> "Boxes"|>,
-         "TeXAssistantTemplate"]}]}], ")"}], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "11"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{11}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}], "+", 
-    RowBox[{"18", 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubsuperscriptBox["\[Gamma]", "22", "2"], TraditionalForm], 
-       "errors" -> {}, "input" -> "\\gamma_{22}^2", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "21"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{21}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"], 
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "65"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{65}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"]}]}]}]}], "Text",
+           SubsuperscriptBox[
+            StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+         "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+     "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+    "TeXAssistantTemplate"], " "}]}], "Text",
   CellChangeTimes->{
    3.979655756682125*^9, {3.979655819269829*^9, 3.979655837100708*^9}, {
     3.979655877075662*^9, 3.979655880851604*^9}, {3.979655912334051*^9, 
@@ -2081,30 +3323,138 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
    "TeXAssistantTemplate"], "\[IndentingNewLine]", 
   RowBox[{"=", 
    RowBox[{
-    RowBox[{"[", 
-     RowBox[{
-      TemplateBox[<|"boxes" -> FormBox[
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
           RowBox[{"\[LeftAngleBracket]", 
             RowBox[{
               SubsuperscriptBox[
                StyleBox["a", "TI"], "1", "\[Dagger]"], 
               SubscriptBox[
-               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", 
+      TemplateBox[<|"boxes" -> FormBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
           TraditionalForm], "errors" -> {}, "input" -> 
-        "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"], "+", 
-      RowBox[{"2", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SuperscriptBox[
-            RowBox[{"\[LeftAngleBracket]", 
-              RowBox[{
-                SubsuperscriptBox[
-                 StyleBox["a", "TI"], "1", "\[Dagger]"], 
-                SubscriptBox[
-                 StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
-           TraditionalForm], "errors" -> {}, "input" -> 
-         "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}]}], "]"}], "[", 
+        "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"]}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", 
     RowBox[{
      TemplateBox[<|"boxes" -> FormBox[
          RowBox[{"\[LeftAngleBracket]", 
@@ -2115,6 +3465,1103 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
          TraditionalForm], "errors" -> {}, "input" -> 
        "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", 
+   RowBox[{"3", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "3"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"9", " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "9"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"6", " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "6"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"3", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "3"}], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"2", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "2"}], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"+", " ", "2"}], "  ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2^\\dagger a_1^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"]}], " ", "+", " ", 
+    RowBox[{"2", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_1 a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, 
+       "input" -> "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> 
+       "Boxes"|>,
+      "TeXAssistantTemplate"], 
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], " "}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "1", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"6", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "6"}], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"4", " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "2"}], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"16", " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "2"}], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "2"}], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"], 
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "1", "\[Dagger]"]}], 
+          "\[RightAngleBracket]"}], TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1^\\dagger a_1^\\dagger \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], " ", "+", " ", 
+   RowBox[{"2", 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2 a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_1 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_1^\\dagger a_2^\\dagger \\rangle^2", "state" -> 
+      "Boxes"|>,
+     "TeXAssistantTemplate"]}]}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"+", " ", "4"}], " ", 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "2", "\[Dagger]"]}], 
+           "\[RightAngleBracket]"}], "2"], TraditionalForm], "errors" -> {}, 
+      "input" -> "\\langle a_1^\\dagger a_2^\\dagger \\rangle^2", "state" -> 
+      "Boxes"|>,
+     "TeXAssistantTemplate"], 
+    TemplateBox[<|"boxes" -> FormBox[
+        SuperscriptBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_1 a_2 \\rangle^2", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"]}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"[", 
+    RowBox[{
+     TemplateBox[<|"boxes" -> FormBox[
+         RowBox[{"\[LeftAngleBracket]", 
+           RowBox[{
+             SubsuperscriptBox[
+              StyleBox["a", "TI"], "1", "\[Dagger]"], 
+             SubscriptBox[
+              StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_1^\\dagger a_1 \\rangle", "state" -> "Boxes"|>,
       "TeXAssistantTemplate"], "+", 
      RowBox[{"2", 
       TemplateBox[<|"boxes" -> FormBox[
@@ -2122,12 +4569,35 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
            RowBox[{"\[LeftAngleBracket]", 
              RowBox[{
                SubsuperscriptBox[
-                StyleBox["a", "TI"], "2", "\[Dagger]"], 
+                StyleBox["a", "TI"], "1", "\[Dagger]"], 
                SubscriptBox[
-                StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+                StyleBox["a", "TI"], "1"]}], "\[RightAngleBracket]"}], "2"], 
           TraditionalForm], "errors" -> {}, "input" -> 
-        "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"]}]}], "]"}]}], "\[IndentingNewLine]", 
+        "\\langle a_1^\\dagger a_1 \\rangle^2", "state" -> "Boxes"|>,
+       "TeXAssistantTemplate"]}]}], "]"}], "[", 
+   RowBox[{
+    TemplateBox[<|"boxes" -> FormBox[
+        RowBox[{"\[LeftAngleBracket]", 
+          RowBox[{
+            SubsuperscriptBox[
+             StyleBox["a", "TI"], "2", "\[Dagger]"], 
+            SubscriptBox[
+             StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], 
+        TraditionalForm], "errors" -> {}, "input" -> 
+      "\\langle a_2^\\dagger a_2 \\rangle", "state" -> "Boxes"|>,
+     "TeXAssistantTemplate"], "+", 
+    RowBox[{"2", 
+     TemplateBox[<|"boxes" -> FormBox[
+         SuperscriptBox[
+          RowBox[{"\[LeftAngleBracket]", 
+            RowBox[{
+              SubsuperscriptBox[
+               StyleBox["a", "TI"], "2", "\[Dagger]"], 
+              SubscriptBox[
+               StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
+         TraditionalForm], "errors" -> {}, "input" -> 
+       "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
+      "TeXAssistantTemplate"]}]}], "]"}], "\[IndentingNewLine]", 
   RowBox[{
    RowBox[{"+", "4"}], 
    TemplateBox[<|"boxes" -> FormBox[
@@ -2193,58 +4663,7 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
              StyleBox["a", "TI"], "2"]}], "\[RightAngleBracket]"}], "2"], 
        TraditionalForm], "errors" -> {}, "input" -> 
      "\\langle a_2^\\dagger a_2 \\rangle^2", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"]}], "\[IndentingNewLine]", 
-  RowBox[{"=", 
-   RowBox[{
-    RowBox[{"[", 
-     RowBox[{
-      TemplateBox[<|"boxes" -> FormBox[
-          SubscriptBox["\[Gamma]", "11"], TraditionalForm], "errors" -> {}, 
-        "input" -> "\\gamma_{11}", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"], "+", 
-      RowBox[{"2", 
-       TemplateBox[<|"boxes" -> FormBox[
-           SubsuperscriptBox["\[Gamma]", "11", "2"], TraditionalForm], 
-         "errors" -> {}, "input" -> "\\gamma_{11}^2", "state" -> "Boxes"|>,
-        "TeXAssistantTemplate"]}]}], "]"}], "[", 
-    RowBox[{
-     TemplateBox[<|"boxes" -> FormBox[
-         SubscriptBox["\[Gamma]", "22"], TraditionalForm], "errors" -> {}, 
-       "input" -> "\\gamma_{22}", "state" -> "Boxes"|>,
-      "TeXAssistantTemplate"], "+", 
-     RowBox[{"2", 
-      TemplateBox[<|"boxes" -> FormBox[
-          SubsuperscriptBox["\[Gamma]", "22", "2"], TraditionalForm], 
-        "errors" -> {}, "input" -> "\\gamma_{22}^2", "state" -> "Boxes"|>,
-       "TeXAssistantTemplate"]}]}], "]"}]}], "\[IndentingNewLine]", 
-  RowBox[{
-   RowBox[{"+", "4"}], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubscriptBox["\[Gamma]", "11"], TraditionalForm], "errors" -> {}, 
-     "input" -> "\\gamma_{11}", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubscriptBox["\[Gamma]", "22"], TraditionalForm], "errors" -> {}, 
-     "input" -> "\\gamma_{22}", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubscriptBox["\[Gamma]", "21"], TraditionalForm], "errors" -> {}, 
-     "input" -> "\\gamma_{21}", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubscriptBox["\[Gamma]", "65"], TraditionalForm], "errors" -> {}, 
-     "input" -> "\\gamma_{65}", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"]}], "\[IndentingNewLine]", 
-  RowBox[{
-   RowBox[{"+", "4"}], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubsuperscriptBox["\[Gamma]", "11", "2"], TraditionalForm], 
-     "errors" -> {}, "input" -> "\\gamma_{11}^2", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"], 
-   TemplateBox[<|"boxes" -> FormBox[
-       SubsuperscriptBox["\[Gamma]", "22", "2"], TraditionalForm], 
-     "errors" -> {}, "input" -> "\\gamma_{22}^2", "state" -> "Boxes"|>,
-    "TeXAssistantTemplate"]}]}], "Text",
+    "TeXAssistantTemplate"]}], "\[IndentingNewLine]"}], "Text",
   CellChangeTimes->{
    3.979655756682125*^9, {3.979655819269829*^9, 3.979655837100708*^9}, {
     3.979655877075662*^9, 3.979655880851604*^9}, {3.979655912334051*^9, 
@@ -2261,15 +4680,19 @@ a_1 a_2^\\dagger a_2)^2\\rangle", "state" -> "Boxes"|>,
     3.97965876378334*^9, 3.979658769322489*^9}, 3.979659116729824*^9},
   ExpressionUUID->"282e30e6-3e8b-064a-b2ad-3431962d1fc7"]
 }], "Text",
- CellChangeTimes->{{3.979824725407942*^9, 3.979824757144245*^9}, {
-  3.979824897326411*^9, 3.9798249370203648`*^9}, {3.979825030910896*^9, 
-  3.9798250406438*^9}, {3.9798250759019947`*^9, 3.97982509806562*^9}, {
-  3.979825235261211*^9, 3.979825301983091*^9}, {3.9798253762200966`*^9, 
-  3.979825564481335*^9}, {3.979825596733923*^9, 3.9798257600901623`*^9}, {
-  3.979826004567543*^9, 3.979826014815319*^9}, {3.985759007800497*^9, 
-  3.9857590090370045`*^9}, {3.9857590518473816`*^9, 
-  3.9857590753583317`*^9}},ExpressionUUID->"08994f24-7c8d-e944-adf9-\
-5923c3fe3a5c"],
+ CellChangeTimes->CompressedData["
+1:eJxNz1tI2gEUBnBxtdkiFiGo4CihzCSaUFEQxLowusiQbYVQVCzFTMNyig/6
+YOyCvSTJ2ppYMwkrKLeiKLpQLWF0MQqiIpLKim4zotY0GNb/+z/5cPhx+Dgf
+HM5b1SsplUKh8IiBOzGDi6dOf15fZ88KvGni78F1Z8IRfML1XkKqlX4FE72G
+f9DMyr+FmxV1j88I9dqZOEiLfsSGLJk5HQoNX7OgzUcVQlGKpR4yGdsKONB5
+W5szTPQ+40jg7FO9HGp0CiUUOwLirjl/HqWkUAbFgWMl7LDekV52a9Uw8SVD
+B90nrUYoSdNaoInGdcHPbQW/oea9fJ28c5k34KHnjS/cWGaxn9yl7Aso9P34
+C0euvUEYcaYKwdWY/cjvyCcWoqCb72fAcf4cGwY/eEjrxqq58P/5Po/Mk5dK
+YF9/TimcSs19DbMDkeVQnKaphAOOzBpob/9ZT/bzphugKVWphn92yjSQrnN9
+DDdYtNUCRRxLO9kjCNnCNTXTq+yERcyxJmgwTrZBwYtmK7R/+eWFjSnZhzD2
+3d4pFA3tsroJl9cm40kVD5Ogm93bAXsyo4egMWN8HtqGq4/hlEp9Dis/HTxw
+4O/RbzT4XN+SBO8B0v1wBg==
+  "],ExpressionUUID->"08994f24-7c8d-e944-adf9-5923c3fe3a5c"],
 
 Cell[BoxData[
  RowBox[{
@@ -22757,8 +25180,8 @@ DgrVlhaP3gng5NKya/ZTuv46ctGeYteMByGP6zmoajt/kqPY6/P1oOAGev7/
 }, Open  ]]
 }, Open  ]]
 },
-WindowSize->{1140, 567.75},
-WindowMargins->{{Automatic, -1.5}, {96, Automatic}},
+WindowSize->{1141.2, 568.8},
+WindowMargins->{{-1157.4, Automatic}, {Automatic, -5.3999999999999995`}},
 Magnification:>1.3 Inherited,
 FrontEndVersion->"14.0 para Microsoft Windows (64-bit) (December 12, 2023)",
 StyleDefinitions->FrontEnd`FileName[{"Report"}, "StandardReport.nb", 
@@ -22782,321 +25205,321 @@ Cell[756, 27, 621, 16, 46, "Subtitle",ExpressionUUID->"0e7fe550-510b-844c-b793-b
 Cell[1380, 45, 127, 3, 40, "Subsubtitle",ExpressionUUID->"3be82147-370e-3d4c-9c54-e8507bb7f5d7"],
 Cell[1510, 50, 167, 3, 53, "Author",ExpressionUUID->"fb6e0e61-97bc-2540-bf93-a45689d04212"],
 Cell[1680, 55, 192, 3, 22, "Department",ExpressionUUID->"914c997a-c991-0640-ad68-5cbd5acbe84d"],
-Cell[1875, 60, 247, 7, 74, "Date",ExpressionUUID->"6a119c69-51fc-474c-8cdf-d56cde39386d"],
+Cell[1875, 60, 294, 7, 74, "Date",ExpressionUUID->"6a119c69-51fc-474c-8cdf-d56cde39386d"],
 Cell[CellGroupData[{
-Cell[2147, 71, 191, 3, 88, "Section",ExpressionUUID->"09dcfa06-11f5-524e-b01c-8b4b839ba51b"],
+Cell[2194, 71, 191, 3, 88, "Section",ExpressionUUID->"09dcfa06-11f5-524e-b01c-8b4b839ba51b"],
 Cell[CellGroupData[{
-Cell[2363, 78, 289, 4, 44, "Subsection",ExpressionUUID->"bd4955d4-0364-de4f-b0cc-5bfa84cf9534"],
-Cell[2655, 84, 9006, 215, 494, "Text",ExpressionUUID->"c349236a-adb6-8448-8ae7-116060e39fcc"],
-Cell[11664, 301, 1413, 33, 202, "Input",ExpressionUUID->"c904732e-7162-024a-a5f8-a4afc8ac689a"],
-Cell[13080, 336, 330, 7, 74, "Text",ExpressionUUID->"1c1c9c16-9ff7-c143-8f7d-8905032996de"]
+Cell[2410, 78, 289, 4, 44, "Subsection",ExpressionUUID->"bd4955d4-0364-de4f-b0cc-5bfa84cf9534"],
+Cell[2702, 84, 9006, 215, 494, "Text",ExpressionUUID->"c349236a-adb6-8448-8ae7-116060e39fcc"],
+Cell[11711, 301, 1413, 33, 202, "Input",ExpressionUUID->"c904732e-7162-024a-a5f8-a4afc8ac689a"],
+Cell[13127, 336, 378, 8, 74, "Text",ExpressionUUID->"1c1c9c16-9ff7-c143-8f7d-8905032996de"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[13447, 348, 258, 7, 79, "Subsection",ExpressionUUID->"5bb2bdb3-388a-d54a-b666-707bf65b6c62"],
-Cell[13708, 357, 827, 21, 51, "Text",ExpressionUUID->"7ff080ff-5dce-d643-ba97-2531feeceaf8"],
-Cell[14538, 380, 2542, 50, 243, "Input",ExpressionUUID->"d6aba166-8e00-9347-931a-675610f01e4b"],
-Cell[17083, 432, 2464, 64, 51, "Text",ExpressionUUID->"03553b5e-19bc-9b42-afbe-3c2c51e356c6"],
-Cell[19550, 498, 2953, 60, 243, "Input",ExpressionUUID->"949d7da5-f023-7249-a34c-2113b2e7bcf4"],
-Cell[22506, 560, 512, 14, 76, "Text",ExpressionUUID->"26a00679-7922-c743-afea-c195cf4dbb23"],
-Cell[23021, 576, 2084, 37, 201, "Input",ExpressionUUID->"a4b9b13b-5d52-5e4a-b291-28da1afb8dce"]
+Cell[13542, 349, 258, 7, 79, "Subsection",ExpressionUUID->"5bb2bdb3-388a-d54a-b666-707bf65b6c62"],
+Cell[13803, 358, 827, 21, 51, "Text",ExpressionUUID->"7ff080ff-5dce-d643-ba97-2531feeceaf8"],
+Cell[14633, 381, 2542, 50, 243, "Input",ExpressionUUID->"d6aba166-8e00-9347-931a-675610f01e4b"],
+Cell[17178, 433, 2464, 64, 51, "Text",ExpressionUUID->"03553b5e-19bc-9b42-afbe-3c2c51e356c6"],
+Cell[19645, 499, 2953, 60, 243, "Input",ExpressionUUID->"949d7da5-f023-7249-a34c-2113b2e7bcf4"],
+Cell[22601, 561, 512, 14, 76, "Text",ExpressionUUID->"26a00679-7922-c743-afea-c195cf4dbb23"],
+Cell[23116, 577, 2084, 37, 201, "Input",ExpressionUUID->"a4b9b13b-5d52-5e4a-b291-28da1afb8dce"]
 }, Open  ]]
 }, Open  ]],
-Cell[25132, 617, 542, 13, 90, "Section",ExpressionUUID->"61c02979-c940-0341-b1ac-c7bfbc409d48"],
+Cell[25227, 618, 542, 13, 90, "Section",ExpressionUUID->"61c02979-c940-0341-b1ac-c7bfbc409d48"],
 Cell[CellGroupData[{
-Cell[25699, 634, 2096, 50, 57, "Subsubtitle",ExpressionUUID->"9cc3ffda-ee60-2342-a0ee-66505bb7048a"],
-Cell[27798, 686, 1742, 43, 202, "Text",ExpressionUUID->"a41d5b41-27db-7d43-a588-b601d7519886"],
-Cell[29543, 731, 943, 21, 120, "Text",ExpressionUUID->"8412e779-e727-2749-a8c9-c194e76cd69a"],
+Cell[25794, 635, 2096, 50, 57, "Subsubtitle",ExpressionUUID->"9cc3ffda-ee60-2342-a0ee-66505bb7048a"],
+Cell[27893, 687, 1742, 43, 202, "Text",ExpressionUUID->"a41d5b41-27db-7d43-a588-b601d7519886"],
+Cell[29638, 732, 943, 21, 120, "Text",ExpressionUUID->"8412e779-e727-2749-a8c9-c194e76cd69a"],
 Cell[CellGroupData[{
-Cell[30511, 756, 526, 13, 76, "Input",ExpressionUUID->"0841a7e6-3743-f14c-99b4-f6f119bf02f5"],
-Cell[31040, 771, 694, 13, 68, "Output",ExpressionUUID->"799ce91b-6cef-7a48-bd30-e197073921ec"]
+Cell[30606, 757, 526, 13, 76, "Input",ExpressionUUID->"0841a7e6-3743-f14c-99b4-f6f119bf02f5"],
+Cell[31135, 772, 694, 13, 68, "Output",ExpressionUUID->"799ce91b-6cef-7a48-bd30-e197073921ec"]
 }, Open  ]],
-Cell[31749, 787, 1254, 28, 107, "Text",ExpressionUUID->"3e789ade-c2f0-4545-9a67-c644a3cc2d45"],
+Cell[31844, 788, 1254, 28, 107, "Text",ExpressionUUID->"3e789ade-c2f0-4545-9a67-c644a3cc2d45"],
 Cell[CellGroupData[{
-Cell[33028, 819, 1694, 45, 335, "Input",ExpressionUUID->"b8a9969c-a3b3-0a48-867e-7c80de3fe02d"],
-Cell[34725, 866, 532, 7, 50, "Output",ExpressionUUID->"e40a165a-ca7e-6c4c-a080-f4df25dde777"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[35294, 878, 556, 13, 93, "Section",ExpressionUUID->"e38c7544-a7f8-474b-a4e9-88969fa2215c"],
-Cell[35853, 893, 14946, 349, 373, "Text",ExpressionUUID->"463360c7-4afb-c840-8757-a333a6959aae"],
-Cell[50802, 1244, 3663, 105, 278, "Input",ExpressionUUID->"5f748744-3395-ed46-a2fb-4b3d5a045215"]
+Cell[33123, 820, 1694, 45, 335, "Input",ExpressionUUID->"b8a9969c-a3b3-0a48-867e-7c80de3fe02d"],
+Cell[34820, 867, 532, 7, 50, "Output",ExpressionUUID->"e40a165a-ca7e-6c4c-a080-f4df25dde777"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[54502, 1354, 559, 14, 93, "Section",ExpressionUUID->"8ea16a67-5ad6-3343-aabf-842066b28cd4"],
-Cell[55064, 1370, 39218, 901, 1447, "Text",ExpressionUUID->"08994f24-7c8d-e944-adf9-5923c3fe3a5c"],
-Cell[94285, 2273, 43407, 1095, 1377, "Input",ExpressionUUID->"48c55715-2654-ce45-aa38-146cb13b9321"]
+Cell[35389, 879, 556, 13, 93, "Section",ExpressionUUID->"e38c7544-a7f8-474b-a4e9-88969fa2215c"],
+Cell[35948, 894, 14946, 349, 373, "Text",ExpressionUUID->"463360c7-4afb-c840-8757-a333a6959aae"],
+Cell[50897, 1245, 3663, 105, 278, "Input",ExpressionUUID->"5f748744-3395-ed46-a2fb-4b3d5a045215"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[137729, 3373, 393, 9, 90, "Section",ExpressionUUID->"22dbf68b-fa2a-6847-abf6-ce3960391ae5"],
-Cell[138125, 3384, 701, 19, 187, "Input",ExpressionUUID->"f278a522-e36a-5042-bff9-e3c32fb6968b"]
+Cell[54597, 1355, 559, 14, 93, "Section",ExpressionUUID->"8ea16a67-5ad6-3343-aabf-842066b28cd4"],
+Cell[55159, 1371, 140670, 3323, 2557, "Text",ExpressionUUID->"08994f24-7c8d-e944-adf9-5923c3fe3a5c"],
+Cell[195832, 4696, 43407, 1095, 1377, "Input",ExpressionUUID->"48c55715-2654-ce45-aa38-146cb13b9321"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[138863, 3408, 237, 4, 88, "Section",ExpressionUUID->"4e097a99-4d1a-9d45-ad63-9ddb5ddd1309"],
-Cell[CellGroupData[{
-Cell[139125, 3416, 168, 3, 44, "Subsection",ExpressionUUID->"4ec337c9-e5bb-c042-bc5e-d9a6b539cc99"],
-Cell[139296, 3421, 229, 5, 44, "Text",ExpressionUUID->"054e3b73-3485-fc41-8454-87a3725d75ca"],
-Cell[139528, 3428, 1188, 27, 278, "Input",ExpressionUUID->"09e7562e-8bc9-b245-8161-96275f028452"],
-Cell[CellGroupData[{
-Cell[140741, 3459, 177, 3, 42, "Subsubsection",ExpressionUUID->"f72c002d-84ce-554d-af6a-1b58a84caf81"],
-Cell[140921, 3464, 1254, 31, 47, "Text",ExpressionUUID->"59ecb1a6-6795-664e-978b-a26b807180ab"],
-Cell[CellGroupData[{
-Cell[142200, 3499, 1079, 29, 116, "Input",ExpressionUUID->"9ab90156-9ed9-3745-b9a7-26db7944fcf5"],
-Cell[143282, 3530, 414, 6, 50, "Output",ExpressionUUID->"1968bde5-608d-8f4c-a71f-d08d8d66f0ed"]
-}, Open  ]],
-Cell[143711, 3539, 1118, 29, 47, "Text",ExpressionUUID->"493930ca-5333-dd40-9306-e484bf6b5c1c"],
-Cell[CellGroupData[{
-Cell[144854, 3572, 1353, 36, 116, "Input",ExpressionUUID->"fd5e3acf-53c9-4f47-bafd-969f1754f5f3"],
-Cell[146210, 3610, 317, 4, 50, "Output",ExpressionUUID->"47761187-6f9c-2b4e-b1e3-88b4485df92c"]
-}, Open  ]],
-Cell[146542, 3617, 1144, 31, 77, "Text",ExpressionUUID->"ed30b892-fb25-f846-9608-811c5e44f261"],
-Cell[CellGroupData[{
-Cell[147711, 3652, 432, 10, 70, "Input",ExpressionUUID->"db19827b-8ccb-9f44-9732-7edadaa4c005"],
-Cell[148146, 3664, 3600, 95, 126, "Output",ExpressionUUID->"bbbf00f8-57f5-3948-8424-9bc215a359aa"]
+Cell[239276, 5796, 393, 9, 90, "Section",ExpressionUUID->"22dbf68b-fa2a-6847-abf6-ce3960391ae5"],
+Cell[239672, 5807, 701, 19, 187, "Input",ExpressionUUID->"f278a522-e36a-5042-bff9-e3c32fb6968b"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[151783, 3764, 3090, 89, 324, "Input",ExpressionUUID->"e9d6611a-0278-bc4f-b055-9aaf98cf0a84"],
-Cell[154876, 3855, 175, 2, 50, "Output",ExpressionUUID->"ea0cc739-2391-404b-9b48-527092cbe190"]
-}, Open  ]],
-Cell[155066, 3860, 161, 3, 44, "Text",ExpressionUUID->"a1b4c723-846c-bc4a-bec5-7590aacd124b"],
+Cell[240410, 5831, 237, 4, 88, "Section",ExpressionUUID->"4e097a99-4d1a-9d45-ad63-9ddb5ddd1309"],
 Cell[CellGroupData[{
-Cell[155252, 3867, 1734, 42, 208, "Input",ExpressionUUID->"801f45aa-a20c-cf4a-a1af-687b440d4037"],
-Cell[156989, 3911, 1831, 54, 88, "Output",ExpressionUUID->"1decd176-90b0-0040-9ca1-44350639d05b"]
+Cell[240672, 5839, 168, 3, 44, "Subsection",ExpressionUUID->"4ec337c9-e5bb-c042-bc5e-d9a6b539cc99"],
+Cell[240843, 5844, 229, 5, 44, "Text",ExpressionUUID->"054e3b73-3485-fc41-8454-87a3725d75ca"],
+Cell[241075, 5851, 1188, 27, 278, "Input",ExpressionUUID->"09e7562e-8bc9-b245-8161-96275f028452"],
+Cell[CellGroupData[{
+Cell[242288, 5882, 177, 3, 42, "Subsubsection",ExpressionUUID->"f72c002d-84ce-554d-af6a-1b58a84caf81"],
+Cell[242468, 5887, 1254, 31, 47, "Text",ExpressionUUID->"59ecb1a6-6795-664e-978b-a26b807180ab"],
+Cell[CellGroupData[{
+Cell[243747, 5922, 1079, 29, 116, "Input",ExpressionUUID->"9ab90156-9ed9-3745-b9a7-26db7944fcf5"],
+Cell[244829, 5953, 414, 6, 50, "Output",ExpressionUUID->"1968bde5-608d-8f4c-a71f-d08d8d66f0ed"]
 }, Open  ]],
-Cell[158835, 3968, 289, 6, 74, "Text",ExpressionUUID->"76c086ca-29b5-9842-b27e-db5081c279b9"]
+Cell[245258, 5962, 1118, 29, 47, "Text",ExpressionUUID->"493930ca-5333-dd40-9306-e484bf6b5c1c"],
+Cell[CellGroupData[{
+Cell[246401, 5995, 1353, 36, 116, "Input",ExpressionUUID->"fd5e3acf-53c9-4f47-bafd-969f1754f5f3"],
+Cell[247757, 6033, 317, 4, 50, "Output",ExpressionUUID->"47761187-6f9c-2b4e-b1e3-88b4485df92c"]
+}, Open  ]],
+Cell[248089, 6040, 1144, 31, 77, "Text",ExpressionUUID->"ed30b892-fb25-f846-9608-811c5e44f261"],
+Cell[CellGroupData[{
+Cell[249258, 6075, 432, 10, 70, "Input",ExpressionUUID->"db19827b-8ccb-9f44-9732-7edadaa4c005"],
+Cell[249693, 6087, 3600, 95, 126, "Output",ExpressionUUID->"bbbf00f8-57f5-3948-8424-9bc215a359aa"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[253330, 6187, 3090, 89, 324, "Input",ExpressionUUID->"e9d6611a-0278-bc4f-b055-9aaf98cf0a84"],
+Cell[256423, 6278, 175, 2, 50, "Output",ExpressionUUID->"ea0cc739-2391-404b-9b48-527092cbe190"]
+}, Open  ]],
+Cell[256613, 6283, 161, 3, 44, "Text",ExpressionUUID->"a1b4c723-846c-bc4a-bec5-7590aacd124b"],
+Cell[CellGroupData[{
+Cell[256799, 6290, 1734, 42, 208, "Input",ExpressionUUID->"801f45aa-a20c-cf4a-a1af-687b440d4037"],
+Cell[258536, 6334, 1831, 54, 88, "Output",ExpressionUUID->"1decd176-90b0-0040-9ca1-44350639d05b"]
+}, Open  ]],
+Cell[260382, 6391, 289, 6, 74, "Text",ExpressionUUID->"76c086ca-29b5-9842-b27e-db5081c279b9"]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[159161, 3979, 160, 3, 41, "Subsubsection",ExpressionUUID->"0eb3057a-5ea1-8447-b2fb-6f2120fd5754"],
-Cell[159324, 3984, 1261, 33, 51, "Text",ExpressionUUID->"b7059fca-81ef-c04e-81a3-c5157462452a"],
+Cell[260708, 6402, 160, 3, 41, "Subsubsection",ExpressionUUID->"0eb3057a-5ea1-8447-b2fb-6f2120fd5754"],
+Cell[260871, 6407, 1261, 33, 51, "Text",ExpressionUUID->"b7059fca-81ef-c04e-81a3-c5157462452a"],
 Cell[CellGroupData[{
-Cell[160610, 4021, 318, 6, 50, "Input",ExpressionUUID->"ce323f8b-ecde-9b43-89d7-24691b0b2306"],
-Cell[160931, 4029, 646, 13, 68, "Output",ExpressionUUID->"a1f6861c-d3ba-0f48-9622-9f8fea3d53b8"]
+Cell[262157, 6444, 318, 6, 50, "Input",ExpressionUUID->"ce323f8b-ecde-9b43-89d7-24691b0b2306"],
+Cell[262478, 6452, 646, 13, 68, "Output",ExpressionUUID->"a1f6861c-d3ba-0f48-9622-9f8fea3d53b8"]
 }, Open  ]],
-Cell[161592, 4045, 558, 14, 47, "Text",ExpressionUUID->"06ba887a-c402-024b-a252-fbdf66ece3eb"],
+Cell[263139, 6468, 558, 14, 47, "Text",ExpressionUUID->"06ba887a-c402-024b-a252-fbdf66ece3eb"],
 Cell[CellGroupData[{
-Cell[162175, 4063, 902, 22, 143, "Input",ExpressionUUID->"2d3003b3-ee9e-8644-a168-eda438018efc"],
-Cell[163080, 4087, 219, 3, 50, "Output",ExpressionUUID->"f50b2d4e-acf5-0a4b-aa2c-bd348ce983ab"]
+Cell[263722, 6486, 902, 22, 143, "Input",ExpressionUUID->"2d3003b3-ee9e-8644-a168-eda438018efc"],
+Cell[264627, 6510, 219, 3, 50, "Output",ExpressionUUID->"f50b2d4e-acf5-0a4b-aa2c-bd348ce983ab"]
 }, Open  ]],
-Cell[163314, 4093, 162, 3, 44, "Text",ExpressionUUID->"717020d5-a5c1-094f-ab68-d8018e9870c6"],
+Cell[264861, 6516, 162, 3, 44, "Text",ExpressionUUID->"717020d5-a5c1-094f-ab68-d8018e9870c6"],
 Cell[CellGroupData[{
-Cell[163501, 4100, 389, 9, 70, "Input",ExpressionUUID->"76c28ac2-d821-1e4c-ae4b-b3c9f4906ebe"],
-Cell[163893, 4111, 1251, 34, 68, "Output",ExpressionUUID->"e8e75a75-7f60-f84e-9f79-c7fbc348e15c"]
+Cell[265048, 6523, 389, 9, 70, "Input",ExpressionUUID->"76c28ac2-d821-1e4c-ae4b-b3c9f4906ebe"],
+Cell[265440, 6534, 1251, 34, 68, "Output",ExpressionUUID->"e8e75a75-7f60-f84e-9f79-c7fbc348e15c"]
 }, Open  ]],
-Cell[165159, 4148, 1080, 31, 59, "Text",ExpressionUUID->"529a0b11-39cd-f046-84a1-9b3197641175"],
-Cell[166242, 4181, 156, 3, 44, "Text",ExpressionUUID->"88b7a8b0-64d2-b547-a140-3302e1438b98"],
+Cell[266706, 6571, 1080, 31, 59, "Text",ExpressionUUID->"529a0b11-39cd-f046-84a1-9b3197641175"],
+Cell[267789, 6604, 156, 3, 44, "Text",ExpressionUUID->"88b7a8b0-64d2-b547-a140-3302e1438b98"],
 Cell[CellGroupData[{
-Cell[166423, 4188, 497, 12, 97, "Input",ExpressionUUID->"b9159066-ac15-1e4f-8a71-66b90ab3ccb8"],
-Cell[166923, 4202, 784, 20, 68, "Output",ExpressionUUID->"e4a3848f-dd5e-e74d-b38f-e2ba4bb60a30"]
+Cell[267970, 6611, 497, 12, 97, "Input",ExpressionUUID->"b9159066-ac15-1e4f-8a71-66b90ab3ccb8"],
+Cell[268470, 6625, 784, 20, 68, "Output",ExpressionUUID->"e4a3848f-dd5e-e74d-b38f-e2ba4bb60a30"]
 }, Open  ]],
-Cell[167722, 4225, 555, 14, 47, "Text",ExpressionUUID->"1c2fe11f-467c-af4c-b921-bc61c44a83a1"],
+Cell[269269, 6648, 555, 14, 47, "Text",ExpressionUUID->"1c2fe11f-467c-af4c-b921-bc61c44a83a1"],
 Cell[CellGroupData[{
-Cell[168302, 4243, 307, 6, 70, "Input",ExpressionUUID->"fac212fa-9fef-9941-8240-ae4163c1de3e"],
-Cell[168612, 4251, 23958, 563, 648, "Output",ExpressionUUID->"298cbe41-f828-5d47-ae7e-68c97c1d9a03"]
+Cell[269849, 6666, 307, 6, 70, "Input",ExpressionUUID->"fac212fa-9fef-9941-8240-ae4163c1de3e"],
+Cell[270159, 6674, 23958, 563, 648, "Output",ExpressionUUID->"298cbe41-f828-5d47-ae7e-68c97c1d9a03"]
 }, Open  ]],
-Cell[192585, 4817, 160, 3, 44, "Text",ExpressionUUID->"8c6d2aeb-9824-994c-ad25-09ce05941b0c"],
+Cell[294132, 7240, 160, 3, 44, "Text",ExpressionUUID->"8c6d2aeb-9824-994c-ad25-09ce05941b0c"],
 Cell[CellGroupData[{
-Cell[192770, 4824, 572, 13, 70, "Input",ExpressionUUID->"32951430-4893-0141-a21a-159b0d7246fe"],
-Cell[193345, 4839, 1642, 42, 68, "Output",ExpressionUUID->"7be876b7-3652-8642-8424-8847fdd4f013"]
-}, Open  ]]
-}, Closed]],
-Cell[CellGroupData[{
-Cell[195036, 4887, 156, 3, 41, "Subsubsection",ExpressionUUID->"392fab56-415a-8146-b4dc-c870afb18be3"],
-Cell[195195, 4892, 936, 26, 47, "Text",ExpressionUUID->"674288e5-1684-a548-b47f-a6b1cbfa9a1e"],
-Cell[CellGroupData[{
-Cell[196156, 4922, 1471, 37, 208, "Input",ExpressionUUID->"cc3e831f-1429-1747-9e25-904ea2db99df"],
-Cell[197630, 4961, 48000, 839, 317, "Output",ExpressionUUID->"d072d204-27c8-2546-9ed4-0626dc769694"]
-}, Open  ]],
-Cell[245645, 5803, 820, 22, 162, "Input",ExpressionUUID->"2a73ab65-bb6e-9f4e-b5d2-68246b0def25"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[246502, 5830, 420, 10, 44, "Subsubsection",ExpressionUUID->"b9dccb5c-864a-2146-af17-ff1878fb6f04"],
-Cell[246925, 5842, 1932, 58, 285, "Input",ExpressionUUID->"747f6e53-3487-fd48-8c18-07187218d2ba"]
-}, Open  ]]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[248906, 5906, 168, 3, 44, "Subsection",ExpressionUUID->"5f48ff36-f3d6-7d4d-a4e0-b7303758ddcc"],
-Cell[CellGroupData[{
-Cell[249099, 5913, 158, 3, 42, "Subsubsection",ExpressionUUID->"561c9d7e-7966-e748-847c-d797ddba5cf1"],
-Cell[249260, 5918, 1675, 34, 278, "Input",ExpressionUUID->"40af202c-95c3-4040-b95e-46bb202bba7e"],
-Cell[250938, 5954, 637, 16, 46, "Text",ExpressionUUID->"1529b5d4-9d4b-7447-9def-0734ccf53c94"],
-Cell[CellGroupData[{
-Cell[251600, 5974, 320, 6, 50, "Input",ExpressionUUID->"16e2befe-f7c5-0a49-bceb-15ded5ccde89"],
-Cell[251923, 5982, 198, 3, 50, "Output",ExpressionUUID->"4636b324-22f1-0a40-87b3-65a58af80b69"]
-}, Open  ]],
-Cell[252136, 5988, 558, 14, 47, "Text",ExpressionUUID->"9512b6e4-2936-524d-9665-d767d006ad08"],
-Cell[CellGroupData[{
-Cell[252719, 6006, 331, 7, 70, "Input",ExpressionUUID->"57241308-b335-0348-b978-c5f64afc3dd9"],
-Cell[253053, 6015, 1353, 38, 68, "Output",ExpressionUUID->"8cbdb7d2-aff9-9942-aee7-589bcdf520fa"]
-}, Open  ]],
-Cell[254421, 6056, 778, 20, 46, "Text",ExpressionUUID->"07a1d1a2-4f2b-7d4f-8a6b-2236a2710ab3"],
-Cell[CellGroupData[{
-Cell[255224, 6080, 1158, 31, 116, "Input",ExpressionUUID->"b56e49e8-1ee7-974d-86d5-8accd5d2215d"],
-Cell[256385, 6113, 270, 4, 50, "Output",ExpressionUUID->"9a80bd26-b7c4-4941-8736-018e758d6917"]
+Cell[294317, 7247, 572, 13, 70, "Input",ExpressionUUID->"32951430-4893-0141-a21a-159b0d7246fe"],
+Cell[294892, 7262, 1642, 42, 68, "Output",ExpressionUUID->"7be876b7-3652-8642-8424-8847fdd4f013"]
 }, Open  ]]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[256704, 6123, 156, 3, 41, "Subsubsection",ExpressionUUID->"42393a07-411e-6c44-a642-a360f5c20545"],
-Cell[256863, 6128, 936, 26, 47, "Text",ExpressionUUID->"a085ff67-459d-4743-8721-877d7cefed67"],
+Cell[296583, 7310, 156, 3, 41, "Subsubsection",ExpressionUUID->"392fab56-415a-8146-b4dc-c870afb18be3"],
+Cell[296742, 7315, 936, 26, 47, "Text",ExpressionUUID->"674288e5-1684-a548-b47f-a6b1cbfa9a1e"],
 Cell[CellGroupData[{
-Cell[257824, 6158, 1531, 38, 208, "Input",ExpressionUUID->"dac6fa60-a293-d545-bfff-69d3abca0390"],
-Cell[259358, 6198, 48022, 839, 317, "Output",ExpressionUUID->"429d409d-d8c6-174e-b012-b1db6658882a"]
-}, Open  ]]
-}, Open  ]]
+Cell[297703, 7345, 1471, 37, 208, "Input",ExpressionUUID->"cc3e831f-1429-1747-9e25-904ea2db99df"],
+Cell[299177, 7384, 48000, 839, 317, "Output",ExpressionUUID->"d072d204-27c8-2546-9ed4-0626dc769694"]
+}, Open  ]],
+Cell[347192, 8226, 820, 22, 162, "Input",ExpressionUUID->"2a73ab65-bb6e-9f4e-b5d2-68246b0def25"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[307441, 7044, 221, 4, 44, "Subsection",ExpressionUUID->"b98be609-f0b8-f943-8d11-0b3deb6e3f63"],
-Cell[CellGroupData[{
-Cell[307687, 7052, 156, 3, 42, "Subsubsection",ExpressionUUID->"2dda709f-426d-c84b-82b2-1311eebabc8d"],
-Cell[307846, 7057, 1188, 27, 278, "Input",ExpressionUUID->"f49c14a1-1bb9-7d4f-ad23-a5d0ae804c6b"],
-Cell[309037, 7086, 637, 16, 46, "Text",ExpressionUUID->"27074148-a049-cd44-90b4-fec92f116b58"],
-Cell[CellGroupData[{
-Cell[309699, 7106, 371, 7, 50, "Input",ExpressionUUID->"6a4ba00d-5cb8-e34c-873e-9966596bc90d"],
-Cell[310073, 7115, 222, 3, 50, "Output",ExpressionUUID->"830189ff-e677-d441-af56-201caf92b380"]
-}, Open  ]],
-Cell[310310, 7121, 558, 14, 47, "Text",ExpressionUUID->"83ea90ca-bb89-5a40-9835-79837860e3d2"],
-Cell[CellGroupData[{
-Cell[310893, 7139, 385, 8, 70, "Input",ExpressionUUID->"b96e0ac8-e0b4-064e-a2a5-aba21aeec39f"],
-Cell[311281, 7149, 1377, 38, 68, "Output",ExpressionUUID->"3a821dea-81db-d340-8fd1-5e7e2ff76617"]
-}, Open  ]],
-Cell[312673, 7190, 762, 18, 46, "Text",ExpressionUUID->"69bc0f9b-2774-1f46-8982-ce35f8394679"],
-Cell[CellGroupData[{
-Cell[313460, 7212, 329, 7, 50, "Input",ExpressionUUID->"599a3c66-4bef-054e-ba2d-5060653ad828"],
-Cell[313792, 7221, 41616, 1306, 1375, "Output",ExpressionUUID->"2e383b02-871f-e84a-a1af-6e54ab8e9286"]
-}, Open  ]],
-Cell[355423, 8530, 780, 20, 46, "Text",ExpressionUUID->"20185276-33e3-e448-9d9e-ee32b6164d32"],
-Cell[CellGroupData[{
-Cell[356228, 8554, 1206, 31, 116, "Input",ExpressionUUID->"a965c63a-e7fc-1248-85e9-995b9d690f55"],
-Cell[357437, 8587, 300, 5, 50, "Output",ExpressionUUID->"508058be-de70-664b-b585-c2218a05beb5"]
-}, Open  ]]
-}, Closed]],
-Cell[CellGroupData[{
-Cell[357786, 8598, 156, 3, 41, "Subsubsection",ExpressionUUID->"85ca617e-2420-bc44-81e0-ed3b9b591ad7"],
-Cell[357945, 8603, 936, 26, 47, "Text",ExpressionUUID->"99cef944-bfd3-6b4c-92fa-9667eb4efbc5"],
-Cell[CellGroupData[{
-Cell[358906, 8633, 1519, 38, 208, "Input",ExpressionUUID->"1eb0c258-eabe-6247-b6b4-47ecc9cd411a"],
-Cell[360428, 8673, 48243, 842, 317, "Output",ExpressionUUID->"0eb13108-8615-af43-b74b-f0eb77d876d9"]
-}, Open  ]]
+Cell[348049, 8253, 420, 10, 44, "Subsubsection",ExpressionUUID->"b9dccb5c-864a-2146-af17-ff1878fb6f04"],
+Cell[348472, 8265, 1932, 58, 285, "Input",ExpressionUUID->"747f6e53-3487-fd48-8c18-07187218d2ba"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[408732, 9522, 218, 4, 44, "Subsection",ExpressionUUID->"ff50c0b1-769b-5145-942d-316193baae60"],
+Cell[350453, 8329, 168, 3, 44, "Subsection",ExpressionUUID->"5f48ff36-f3d6-7d4d-a4e0-b7303758ddcc"],
 Cell[CellGroupData[{
-Cell[408975, 9530, 162, 3, 42, "Subsubsection",ExpressionUUID->"13bafc25-26c5-9948-a729-d5fda5da2230"],
-Cell[409140, 9535, 1189, 27, 339, "Input",ExpressionUUID->"af2d0bca-f7cf-4d46-97b1-2f69774f5f77"],
-Cell[410332, 9564, 637, 16, 46, "Text",ExpressionUUID->"a7dcf959-e4da-4b42-a5fb-f84aa3e64348"],
+Cell[350646, 8336, 158, 3, 42, "Subsubsection",ExpressionUUID->"561c9d7e-7966-e748-847c-d797ddba5cf1"],
+Cell[350807, 8341, 1675, 34, 278, "Input",ExpressionUUID->"40af202c-95c3-4040-b95e-46bb202bba7e"],
+Cell[352485, 8377, 637, 16, 46, "Text",ExpressionUUID->"1529b5d4-9d4b-7447-9def-0734ccf53c94"],
 Cell[CellGroupData[{
-Cell[410994, 9584, 369, 7, 50, "Input",ExpressionUUID->"bed265b1-95ee-c541-a31b-8ea9f00acf0a"],
-Cell[411366, 9593, 652, 16, 68, "Output",ExpressionUUID->"cc6f5859-bcd1-4c49-b6e0-80b34fc27b51"]
+Cell[353147, 8397, 320, 6, 50, "Input",ExpressionUUID->"16e2befe-f7c5-0a49-bceb-15ded5ccde89"],
+Cell[353470, 8405, 198, 3, 50, "Output",ExpressionUUID->"4636b324-22f1-0a40-87b3-65a58af80b69"]
 }, Open  ]],
-Cell[412033, 9612, 558, 14, 47, "Text",ExpressionUUID->"8690d716-f162-294f-af11-2f14c05f9713"],
+Cell[353683, 8411, 558, 14, 47, "Text",ExpressionUUID->"9512b6e4-2936-524d-9665-d767d006ad08"],
 Cell[CellGroupData[{
-Cell[412616, 9630, 381, 8, 70, "Input",ExpressionUUID->"0c6f285c-f654-8d44-91e1-8c3b2f4147ba"],
-Cell[413000, 9640, 2205, 62, 98, "Output",ExpressionUUID->"a040c154-593e-974e-a301-981f84dbde88"]
+Cell[354266, 8429, 331, 7, 70, "Input",ExpressionUUID->"57241308-b335-0348-b978-c5f64afc3dd9"],
+Cell[354600, 8438, 1353, 38, 68, "Output",ExpressionUUID->"8cbdb7d2-aff9-9942-aee7-589bcdf520fa"]
 }, Open  ]],
-Cell[415220, 9705, 778, 20, 46, "Text",ExpressionUUID->"f991f56b-ff24-2a4a-a531-b9314b7b099b"],
+Cell[355968, 8479, 778, 20, 46, "Text",ExpressionUUID->"07a1d1a2-4f2b-7d4f-8a6b-2236a2710ab3"],
 Cell[CellGroupData[{
-Cell[416023, 9729, 1205, 31, 116, "Input",ExpressionUUID->"193ec1cb-8e7e-1f45-aca6-ea59d9069556"],
-Cell[417231, 9762, 300, 5, 50, "Output",ExpressionUUID->"fd7036e0-c807-4b4d-9577-84a0d1992509"]
+Cell[356771, 8503, 1158, 31, 116, "Input",ExpressionUUID->"b56e49e8-1ee7-974d-86d5-8accd5d2215d"],
+Cell[357932, 8536, 270, 4, 50, "Output",ExpressionUUID->"9a80bd26-b7c4-4941-8736-018e758d6917"]
 }, Open  ]]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[417580, 9773, 156, 3, 41, "Subsubsection",ExpressionUUID->"ed1e76fa-852f-1e4f-bad1-8eab232d4c1c"],
-Cell[417739, 9778, 936, 26, 47, "Text",ExpressionUUID->"2bd2ed03-87db-e942-b20e-a156df225e64"],
+Cell[358251, 8546, 156, 3, 41, "Subsubsection",ExpressionUUID->"42393a07-411e-6c44-a642-a360f5c20545"],
+Cell[358410, 8551, 936, 26, 47, "Text",ExpressionUUID->"a085ff67-459d-4743-8721-877d7cefed67"],
 Cell[CellGroupData[{
-Cell[418700, 9808, 1572, 39, 208, "Input",ExpressionUUID->"3a12e015-968c-494c-bca4-87e0ce805a1a"],
-Cell[420275, 9849, 48257, 843, 317, "Output",ExpressionUUID->"96dc9479-a76e-c94b-b6a7-1bd4589240c5"]
+Cell[359371, 8581, 1531, 38, 208, "Input",ExpressionUUID->"dac6fa60-a293-d545-bfff-69d3abca0390"],
+Cell[360905, 8621, 48022, 839, 317, "Output",ExpressionUUID->"429d409d-d8c6-174e-b012-b1db6658882a"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[468593, 10699, 270, 6, 44, "Subsection",ExpressionUUID->"fefbfb7c-5fda-c844-87f4-a5aa4c11bac5"],
+Cell[408988, 9467, 221, 4, 44, "Subsection",ExpressionUUID->"b98be609-f0b8-f943-8d11-0b3deb6e3f63"],
 Cell[CellGroupData[{
-Cell[468888, 10709, 159, 3, 42, "Subsubsection",ExpressionUUID->"6bfac756-c173-3d4b-bcab-53ef59f00d6e"],
-Cell[469050, 10714, 1210, 28, 339, "Input",ExpressionUUID->"c51cff97-5301-2945-8b89-ecabca254cca"],
-Cell[470263, 10744, 639, 16, 46, "Text",ExpressionUUID->"27aedb2d-b840-b949-83fd-6471341e22f3"],
+Cell[409234, 9475, 156, 3, 42, "Subsubsection",ExpressionUUID->"2dda709f-426d-c84b-82b2-1311eebabc8d"],
+Cell[409393, 9480, 1188, 27, 278, "Input",ExpressionUUID->"f49c14a1-1bb9-7d4f-ad23-a5d0ae804c6b"],
+Cell[410584, 9509, 637, 16, 46, "Text",ExpressionUUID->"27074148-a049-cd44-90b4-fec92f116b58"],
 Cell[CellGroupData[{
-Cell[470927, 10764, 414, 7, 50, "Input",ExpressionUUID->"60b3de14-0f88-d647-b990-b944d3e080cd"],
-Cell[471344, 10773, 271, 4, 50, "Output",ExpressionUUID->"f155b259-c643-4147-a97a-23480cac5008"]
+Cell[411246, 9529, 371, 7, 50, "Input",ExpressionUUID->"6a4ba00d-5cb8-e34c-873e-9966596bc90d"],
+Cell[411620, 9538, 222, 3, 50, "Output",ExpressionUUID->"830189ff-e677-d441-af56-201caf92b380"]
 }, Open  ]],
-Cell[471630, 10780, 558, 14, 47, "Text",ExpressionUUID->"b94a25c5-6730-ef4a-9eaf-21a2f036ecc3"],
+Cell[411857, 9544, 558, 14, 47, "Text",ExpressionUUID->"83ea90ca-bb89-5a40-9835-79837860e3d2"],
 Cell[CellGroupData[{
-Cell[472213, 10798, 433, 9, 70, "Input",ExpressionUUID->"bcedaefc-529b-bd4a-9019-1fdc0719ee12"],
-Cell[472649, 10809, 3080, 86, 126, "Output",ExpressionUUID->"3a40fa8f-33a1-8549-a8cf-95d29d30b162"]
+Cell[412440, 9562, 385, 8, 70, "Input",ExpressionUUID->"b96e0ac8-e0b4-064e-a2a5-aba21aeec39f"],
+Cell[412828, 9572, 1377, 38, 68, "Output",ExpressionUUID->"3a821dea-81db-d340-8fd1-5e7e2ff76617"]
 }, Open  ]],
-Cell[475744, 10898, 909, 21, 76, "Text",ExpressionUUID->"77d567e1-0b83-384a-920d-595a8dba2ce1"],
+Cell[414220, 9613, 762, 18, 46, "Text",ExpressionUUID->"69bc0f9b-2774-1f46-8982-ce35f8394679"],
 Cell[CellGroupData[{
-Cell[476678, 10923, 1253, 32, 116, "Input",ExpressionUUID->"dc088d37-2ebc-2447-a987-6b817dfb27b4"],
-Cell[477934, 10957, 3224, 87, 126, "Output",ExpressionUUID->"f9e7775f-44ef-5d40-9f1c-2e85fa0b7a0e"]
+Cell[415007, 9635, 329, 7, 50, "Input",ExpressionUUID->"599a3c66-4bef-054e-ba2d-5060653ad828"],
+Cell[415339, 9644, 41616, 1306, 1375, "Output",ExpressionUUID->"2e383b02-871f-e84a-a1af-6e54ab8e9286"]
+}, Open  ]],
+Cell[456970, 10953, 780, 20, 46, "Text",ExpressionUUID->"20185276-33e3-e448-9d9e-ee32b6164d32"],
+Cell[CellGroupData[{
+Cell[457775, 10977, 1206, 31, 116, "Input",ExpressionUUID->"a965c63a-e7fc-1248-85e9-995b9d690f55"],
+Cell[458984, 11010, 300, 5, 50, "Output",ExpressionUUID->"508058be-de70-664b-b585-c2218a05beb5"]
 }, Open  ]]
 }, Closed]],
 Cell[CellGroupData[{
-Cell[481207, 11050, 156, 3, 41, "Subsubsection",ExpressionUUID->"dfe508cf-8346-5744-a750-07b59c31b047"],
-Cell[481366, 11055, 936, 26, 47, "Text",ExpressionUUID->"f5bf87b6-6431-fc44-900e-f5b7f30d6f10"],
+Cell[459333, 11021, 156, 3, 41, "Subsubsection",ExpressionUUID->"85ca617e-2420-bc44-81e0-ed3b9b591ad7"],
+Cell[459492, 11026, 936, 26, 47, "Text",ExpressionUUID->"99cef944-bfd3-6b4c-92fa-9667eb4efbc5"],
 Cell[CellGroupData[{
-Cell[482327, 11085, 1886, 45, 233, "Input",ExpressionUUID->"464477b9-d691-bd49-91e5-827167f31012"],
-Cell[484216, 11132, 48276, 836, 319, "Output",ExpressionUUID->"003ffbc8-e6b7-164b-88ba-4bbc959a348b"],
-Cell[532495, 11970, 30237, 542, 317, "Output",ExpressionUUID->"9eb82303-01b4-9848-859f-203ab1ed5f2c"]
+Cell[460453, 11056, 1519, 38, 208, "Input",ExpressionUUID->"1eb0c258-eabe-6247-b6b4-47ecc9cd411a"],
+Cell[461975, 11096, 48243, 842, 317, "Output",ExpressionUUID->"0eb13108-8615-af43-b74b-f0eb77d876d9"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[562793, 12519, 322, 6, 44, "Subsection",ExpressionUUID->"bb490aa3-28fa-7045-80a6-946681dd1bdf"],
+Cell[510279, 11945, 218, 4, 44, "Subsection",ExpressionUUID->"ff50c0b1-769b-5145-942d-316193baae60"],
 Cell[CellGroupData[{
-Cell[563140, 12529, 159, 3, 42, "Subsubsection",ExpressionUUID->"2468d6e2-33f7-c946-b275-4b7c8deedb72"],
-Cell[563302, 12534, 2991, 61, 243, "Input",ExpressionUUID->"af4342dd-b079-c44c-be4a-63590cf8f215"],
-Cell[566296, 12597, 1694, 37, 324, "Input",ExpressionUUID->"ea546086-560b-4543-982e-4d43fd31a9f7"],
-Cell[567993, 12636, 637, 16, 46, "Text",ExpressionUUID->"9cdfa541-d8b7-3247-a3fa-9c9754be0946"],
+Cell[510522, 11953, 162, 3, 42, "Subsubsection",ExpressionUUID->"13bafc25-26c5-9948-a729-d5fda5da2230"],
+Cell[510687, 11958, 1189, 27, 339, "Input",ExpressionUUID->"af2d0bca-f7cf-4d46-97b1-2f69774f5f77"],
+Cell[511879, 11987, 637, 16, 46, "Text",ExpressionUUID->"a7dcf959-e4da-4b42-a5fb-f84aa3e64348"],
 Cell[CellGroupData[{
-Cell[568655, 12656, 465, 8, 50, "Input",ExpressionUUID->"a6b5984e-aacd-234c-912e-efb5cf12aa0a"],
-Cell[569123, 12666, 315, 4, 50, "Output",ExpressionUUID->"e951ed33-b95a-0c41-847f-842af8115818"]
+Cell[512541, 12007, 369, 7, 50, "Input",ExpressionUUID->"bed265b1-95ee-c541-a31b-8ea9f00acf0a"],
+Cell[512913, 12016, 652, 16, 68, "Output",ExpressionUUID->"cc6f5859-bcd1-4c49-b6e0-80b34fc27b51"]
 }, Open  ]],
-Cell[569453, 12673, 558, 14, 47, "Text",ExpressionUUID->"d57a5adb-53d9-3543-b526-92c15a716132"],
+Cell[513580, 12035, 558, 14, 47, "Text",ExpressionUUID->"8690d716-f162-294f-af11-2f14c05f9713"],
 Cell[CellGroupData[{
-Cell[570036, 12691, 481, 9, 70, "Input",ExpressionUUID->"00535b8d-0743-5b45-858a-28a16bb442b4"],
-Cell[570520, 12702, 9086, 281, 271, "Output",ExpressionUUID->"0557506d-3aec-264f-8523-5e4895d2ecb8"]
+Cell[514163, 12053, 381, 8, 70, "Input",ExpressionUUID->"0c6f285c-f654-8d44-91e1-8c3b2f4147ba"],
+Cell[514547, 12063, 2205, 62, 98, "Output",ExpressionUUID->"a040c154-593e-974e-a301-981f84dbde88"]
+}, Open  ]],
+Cell[516767, 12128, 778, 20, 46, "Text",ExpressionUUID->"f991f56b-ff24-2a4a-a531-b9314b7b099b"],
+Cell[CellGroupData[{
+Cell[517570, 12152, 1205, 31, 116, "Input",ExpressionUUID->"193ec1cb-8e7e-1f45-aca6-ea59d9069556"],
+Cell[518778, 12185, 300, 5, 50, "Output",ExpressionUUID->"fd7036e0-c807-4b4d-9577-84a0d1992509"]
+}, Open  ]]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[519127, 12196, 156, 3, 41, "Subsubsection",ExpressionUUID->"ed1e76fa-852f-1e4f-bad1-8eab232d4c1c"],
+Cell[519286, 12201, 936, 26, 47, "Text",ExpressionUUID->"2bd2ed03-87db-e942-b20e-a156df225e64"],
+Cell[CellGroupData[{
+Cell[520247, 12231, 1572, 39, 208, "Input",ExpressionUUID->"3a12e015-968c-494c-bca4-87e0ce805a1a"],
+Cell[521822, 12272, 48257, 843, 317, "Output",ExpressionUUID->"96dc9479-a76e-c94b-b6a7-1bd4589240c5"]
+}, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[579655, 12989, 156, 3, 42, "Subsubsection",ExpressionUUID->"e66af263-533d-8940-8f20-c7dfb98ff115"],
-Cell[579814, 12994, 936, 26, 47, "Text",ExpressionUUID->"92ce582f-d9e2-a143-a468-83ef7b05defd"],
+Cell[570140, 13122, 270, 6, 44, "Subsection",ExpressionUUID->"fefbfb7c-5fda-c844-87f4-a5aa4c11bac5"],
 Cell[CellGroupData[{
-Cell[580775, 13024, 2413, 59, 278, "Input",ExpressionUUID->"78f31ed3-cd5b-f742-8fb5-a3b91d1faccb"],
-Cell[583191, 13085, 48545, 840, 317, "Output",ExpressionUUID->"8ce9bcc8-6aa9-ac4c-810d-657ab8c6c9eb"],
-Cell[631739, 13927, 30575, 548, 301, "Output",ExpressionUUID->"9d6cbb3c-3f05-3a42-bb92-dff2385880cf"],
-Cell[662317, 14477, 48854, 846, 310, "Output",ExpressionUUID->"7aea84a4-7b04-e14e-ade5-83ffb5f31654"]
+Cell[570435, 13132, 159, 3, 42, "Subsubsection",ExpressionUUID->"6bfac756-c173-3d4b-bcab-53ef59f00d6e"],
+Cell[570597, 13137, 1210, 28, 339, "Input",ExpressionUUID->"c51cff97-5301-2945-8b89-ecabca254cca"],
+Cell[571810, 13167, 639, 16, 46, "Text",ExpressionUUID->"27aedb2d-b840-b949-83fd-6471341e22f3"],
+Cell[CellGroupData[{
+Cell[572474, 13187, 414, 7, 50, "Input",ExpressionUUID->"60b3de14-0f88-d647-b990-b944d3e080cd"],
+Cell[572891, 13196, 271, 4, 50, "Output",ExpressionUUID->"f155b259-c643-4147-a97a-23480cac5008"]
+}, Open  ]],
+Cell[573177, 13203, 558, 14, 47, "Text",ExpressionUUID->"b94a25c5-6730-ef4a-9eaf-21a2f036ecc3"],
+Cell[CellGroupData[{
+Cell[573760, 13221, 433, 9, 70, "Input",ExpressionUUID->"bcedaefc-529b-bd4a-9019-1fdc0719ee12"],
+Cell[574196, 13232, 3080, 86, 126, "Output",ExpressionUUID->"3a40fa8f-33a1-8549-a8cf-95d29d30b162"]
+}, Open  ]],
+Cell[577291, 13321, 909, 21, 76, "Text",ExpressionUUID->"77d567e1-0b83-384a-920d-595a8dba2ce1"],
+Cell[CellGroupData[{
+Cell[578225, 13346, 1253, 32, 116, "Input",ExpressionUUID->"dc088d37-2ebc-2447-a987-6b817dfb27b4"],
+Cell[579481, 13380, 3224, 87, 126, "Output",ExpressionUUID->"f9e7775f-44ef-5d40-9f1c-2e85fa0b7a0e"]
+}, Open  ]]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[582754, 13473, 156, 3, 41, "Subsubsection",ExpressionUUID->"dfe508cf-8346-5744-a750-07b59c31b047"],
+Cell[582913, 13478, 936, 26, 47, "Text",ExpressionUUID->"f5bf87b6-6431-fc44-900e-f5b7f30d6f10"],
+Cell[CellGroupData[{
+Cell[583874, 13508, 1886, 45, 233, "Input",ExpressionUUID->"464477b9-d691-bd49-91e5-827167f31012"],
+Cell[585763, 13555, 48276, 836, 319, "Output",ExpressionUUID->"003ffbc8-e6b7-164b-88ba-4bbc959a348b"],
+Cell[634042, 14393, 30237, 542, 317, "Output",ExpressionUUID->"9eb82303-01b4-9848-859f-203ab1ed5f2c"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[711232, 15330, 377, 7, 44, "Subsection",ExpressionUUID->"d6365fa0-7fde-8148-8266-94d0de002183"],
+Cell[664340, 14942, 322, 6, 44, "Subsection",ExpressionUUID->"bb490aa3-28fa-7045-80a6-946681dd1bdf"],
 Cell[CellGroupData[{
-Cell[711634, 15341, 159, 3, 42, "Subsubsection",ExpressionUUID->"099620a7-b678-634c-9c55-718e3323dbe9"],
-Cell[711796, 15346, 3037, 61, 243, "Input",ExpressionUUID->"8adada82-7434-5243-9940-821751b7af7c"],
-Cell[714836, 15409, 2049, 44, 324, "Input",ExpressionUUID->"58612cd7-f81a-da48-a817-485ee61a5c15"],
-Cell[716888, 15455, 637, 16, 46, "Text",ExpressionUUID->"35dd64b6-df6c-0445-94c9-7c857433e98e"],
+Cell[664687, 14952, 159, 3, 42, "Subsubsection",ExpressionUUID->"2468d6e2-33f7-c946-b275-4b7c8deedb72"],
+Cell[664849, 14957, 2991, 61, 243, "Input",ExpressionUUID->"af4342dd-b079-c44c-be4a-63590cf8f215"],
+Cell[667843, 15020, 1694, 37, 324, "Input",ExpressionUUID->"ea546086-560b-4543-982e-4d43fd31a9f7"],
+Cell[669540, 15059, 637, 16, 46, "Text",ExpressionUUID->"9cdfa541-d8b7-3247-a3fa-9c9754be0946"],
 Cell[CellGroupData[{
-Cell[717550, 15475, 465, 8, 50, "Input",ExpressionUUID->"5f5118fd-ac80-a942-8d8e-a024901a333f"],
-Cell[718018, 15485, 10067, 324, 314, "Output",ExpressionUUID->"d17431d8-2d3f-3c4e-b71e-0d278c0a7046"]
+Cell[670202, 15079, 465, 8, 50, "Input",ExpressionUUID->"a6b5984e-aacd-234c-912e-efb5cf12aa0a"],
+Cell[670670, 15089, 315, 4, 50, "Output",ExpressionUUID->"e951ed33-b95a-0c41-847f-842af8115818"]
 }, Open  ]],
-Cell[728100, 15812, 558, 14, 47, "Text",ExpressionUUID->"fa7353ef-50b1-1c48-9d0d-f91fddad4db1"],
+Cell[671000, 15096, 558, 14, 47, "Text",ExpressionUUID->"d57a5adb-53d9-3543-b526-92c15a716132"],
 Cell[CellGroupData[{
-Cell[728683, 15830, 478, 9, 70, "Input",ExpressionUUID->"4c064581-fb7c-1c4a-853a-2f6a0f79c3a3"],
-Cell[729164, 15841, 99142, 2842, 2669, "Output",ExpressionUUID->"5f296338-86f4-1848-87bd-8254272dc40e"]
+Cell[671583, 15114, 481, 9, 70, "Input",ExpressionUUID->"00535b8d-0743-5b45-858a-28a16bb442b4"],
+Cell[672067, 15125, 9086, 281, 271, "Output",ExpressionUUID->"0557506d-3aec-264f-8523-5e4895d2ecb8"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[828355, 18689, 156, 3, 42, "Subsubsection",ExpressionUUID->"85c1a010-af15-874a-87c3-bfc98de833f9"],
-Cell[828514, 18694, 936, 26, 47, "Text",ExpressionUUID->"e44a006c-d554-d041-be6d-73f1c2ee7dc2"],
+Cell[681202, 15412, 156, 3, 42, "Subsubsection",ExpressionUUID->"e66af263-533d-8940-8f20-c7dfb98ff115"],
+Cell[681361, 15417, 936, 26, 47, "Text",ExpressionUUID->"92ce582f-d9e2-a143-a468-83ef7b05defd"],
 Cell[CellGroupData[{
-Cell[829475, 18724, 2211, 51, 233, "Input",ExpressionUUID->"55c9993c-060a-2849-8e78-2d554f1a8a71"],
-Cell[831689, 18777, 48143, 834, 317, "Output",ExpressionUUID->"381ae196-54fa-c649-840f-ddc46d7cef57"],
-Cell[879835, 19613, 47325, 824, 319, "Output",ExpressionUUID->"adbe7edf-b5ac-b349-9709-0f8165568b37"]
+Cell[682322, 15447, 2413, 59, 278, "Input",ExpressionUUID->"78f31ed3-cd5b-f742-8fb5-a3b91d1faccb"],
+Cell[684738, 15508, 48545, 840, 317, "Output",ExpressionUUID->"8ce9bcc8-6aa9-ac4c-810d-657ab8c6c9eb"],
+Cell[733286, 16350, 30575, 548, 301, "Output",ExpressionUUID->"9d6cbb3c-3f05-3a42-bb92-dff2385880cf"],
+Cell[763864, 16900, 48854, 846, 310, "Output",ExpressionUUID->"7aea84a4-7b04-e14e-ade5-83ffb5f31654"]
+}, Open  ]]
+}, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[927197, 20442, 474, 11, 70, "Input",ExpressionUUID->"7f0de4e3-fc64-7f47-abdf-ad13ce8eecb6"],
-Cell[927674, 20455, 46476, 810, 320, "Output",ExpressionUUID->"531214bc-318e-d246-8bd7-3a79b0ff4d8a"]
+Cell[812779, 17753, 377, 7, 44, "Subsection",ExpressionUUID->"d6365fa0-7fde-8148-8266-94d0de002183"],
+Cell[CellGroupData[{
+Cell[813181, 17764, 159, 3, 42, "Subsubsection",ExpressionUUID->"099620a7-b678-634c-9c55-718e3323dbe9"],
+Cell[813343, 17769, 3037, 61, 243, "Input",ExpressionUUID->"8adada82-7434-5243-9940-821751b7af7c"],
+Cell[816383, 17832, 2049, 44, 324, "Input",ExpressionUUID->"58612cd7-f81a-da48-a817-485ee61a5c15"],
+Cell[818435, 17878, 637, 16, 46, "Text",ExpressionUUID->"35dd64b6-df6c-0445-94c9-7c857433e98e"],
+Cell[CellGroupData[{
+Cell[819097, 17898, 465, 8, 50, "Input",ExpressionUUID->"5f5118fd-ac80-a942-8d8e-a024901a333f"],
+Cell[819565, 17908, 10067, 324, 314, "Output",ExpressionUUID->"d17431d8-2d3f-3c4e-b71e-0d278c0a7046"]
+}, Open  ]],
+Cell[829647, 18235, 558, 14, 47, "Text",ExpressionUUID->"fa7353ef-50b1-1c48-9d0d-f91fddad4db1"],
+Cell[CellGroupData[{
+Cell[830230, 18253, 478, 9, 70, "Input",ExpressionUUID->"4c064581-fb7c-1c4a-853a-2f6a0f79c3a3"],
+Cell[830711, 18264, 99142, 2842, 2669, "Output",ExpressionUUID->"5f296338-86f4-1848-87bd-8254272dc40e"]
+}, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[974187, 21270, 501, 12, 70, "Input",ExpressionUUID->"bc92f8e7-f878-a148-866d-c4153f6f975e"],
-Cell[974691, 21284, 86593, 1467, 346, "Output",ExpressionUUID->"f2fb6acd-f74f-3a46-9d75-dc8c5bedc8b1"]
+Cell[929902, 21112, 156, 3, 42, "Subsubsection",ExpressionUUID->"85c1a010-af15-874a-87c3-bfc98de833f9"],
+Cell[930061, 21117, 936, 26, 47, "Text",ExpressionUUID->"e44a006c-d554-d041-be6d-73f1c2ee7dc2"],
+Cell[CellGroupData[{
+Cell[931022, 21147, 2211, 51, 233, "Input",ExpressionUUID->"55c9993c-060a-2849-8e78-2d554f1a8a71"],
+Cell[933236, 21200, 48143, 834, 317, "Output",ExpressionUUID->"381ae196-54fa-c649-840f-ddc46d7cef57"],
+Cell[981382, 22036, 47325, 824, 319, "Output",ExpressionUUID->"adbe7edf-b5ac-b349-9709-0f8165568b37"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1028744, 22865, 474, 11, 70, "Input",ExpressionUUID->"7f0de4e3-fc64-7f47-abdf-ad13ce8eecb6"],
+Cell[1029221, 22878, 46476, 810, 320, "Output",ExpressionUUID->"531214bc-318e-d246-8bd7-3a79b0ff4d8a"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1075734, 23693, 501, 12, 70, "Input",ExpressionUUID->"bc92f8e7-f878-a148-866d-c4153f6f975e"],
+Cell[1076238, 23707, 86593, 1467, 346, "Output",ExpressionUUID->"f2fb6acd-f74f-3a46-9d75-dc8c5bedc8b1"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]]
